@@ -9,14 +9,14 @@ Welcome to the vue-study wiki!
 1. 全局导航钩子 beforeEach(to,from,next){}
 2. 单个导航钩子
 `
-var routes= {
+var routes= [{
     name: 'login',
     path: '/login',
     components: 'foo',
     meta: {
         headerTitle: 'login'
     }
-}
+}]
 `
 3. 组件内的钩子 beforeRouteEnter(to,from,next){}
 ###### 修饰符总结
