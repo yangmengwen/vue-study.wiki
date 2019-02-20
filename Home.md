@@ -1,4 +1,10 @@
 Welcome to the vue-study wiki!
+###### 生命周期
+> vue共有8个生命周期
+>> beforeCreat()/created(),在beforeCreat创建前阶段vue实例$el和数据对象data都是undefined;在created()创建后阶段vue实例已经初始化，但实例为挂载，获取不到$el,数据对象可获取
+>> beforeMount()/mounted(),beforeMount加载前阶段vue实例完成初始化，但实例挂载到虚拟的Dom节点上，此时Dom元素没有渲染完成；mounted阶段vue实例挂载完成，Dom渲染完成
+>> beforeUpdate()/updated(),当data对象中的数据发生变化时会触发这两个阶段
+>> beforeDestroy()/destoryed(),在此阶段data数据的变化不会触发其变化，destoryed阶段实例的绑定和监听事件都会解除，但是Dom结构依然存在
 ###### 修饰符总结
 >> v-on:click.prevent.self会阻止所有的点击事件
 >> v-on:click.self.prevent只会阻止当前元素自身的点击事件
